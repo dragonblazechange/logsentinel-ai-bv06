@@ -1,4 +1,4 @@
-# 
+# Automatic LogSentinel script. Download and install with integration-ready and scalable-architecture — fast, secure, and easy to use.
 
 
 
